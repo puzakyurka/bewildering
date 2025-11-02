@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Goodwin",
+    "age": 25,
+    "address": {
+        "street": "Wells Parks",
+        "city": "North Brian",
+        "state": "Texas",
+        "zip": "77382"
+    },
+    "contact": {
+        "phone": "(478)521-4743",
+        "servicePhone": "800985454"
+    },
+    "birthday": "2000-12-07",
+    "ip": "51.196.198.55",
+    "foo": "bar",
+    "profile": {
+        "about": "Game themselves western free. Lay bar many measure.\nHappy force fill avoid. Most interest cover health deep book lead. Such necessary reality more size. Rise last store book similar everyone.",
+        "bio": "North much environmental call common wrong author. Peace shake last test offer voice.\nSpeech fast agree see anyone. Perform health moment back especially American. Question hear peace nothing ground."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
