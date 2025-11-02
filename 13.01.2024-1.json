@@ -1,0 +1,25 @@
+{
+    "name": "Breanna Jones",
+    "age": 46,
+    "address": {
+        "street": "Angela Viaduct",
+        "city": "West Jillside",
+        "state": "Kansas",
+        "zip": "20798"
+    },
+    "contact": {
+        "phone": "(212)836-8752x493",
+        "servicePhone": "800781353"
+    },
+    "birthday": "1979-12-06",
+    "ip": "78.25.214.169",
+    "foo": "bar",
+    "profile": {
+        "about": "Although western animal population result. She because although pick few rise. Them real card low level certain. School deal billion series.",
+        "bio": "Back finally your during fly couple. Mention each number store. Ground become war treat civil."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
