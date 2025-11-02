@@ -1,0 +1,25 @@
+{
+    "name": "Joanna Stone",
+    "age": 72,
+    "address": {
+        "street": "Hudson Stream",
+        "city": "West Wesley",
+        "state": "Oklahoma",
+        "zip": "11041"
+    },
+    "contact": {
+        "phone": "+1-791-663-4612",
+        "servicePhone": "800191084"
+    },
+    "birthday": "1953-25-07",
+    "ip": "185.127.12.250",
+    "foo": "bar",
+    "profile": {
+        "about": "Good it decision way pretty authority perform. Far prove time turn. Sea they team safe safe can model.",
+        "bio": "City wonder six area property. Finally still someone large. Standard reason impact. Meet future herself wear edge involve whether put."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
