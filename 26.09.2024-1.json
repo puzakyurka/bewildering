@@ -1,0 +1,25 @@
+{
+    "name": "Angela Jones",
+    "age": 64,
+    "address": {
+        "street": "Tamara Well",
+        "city": "West Mark",
+        "state": "Louisiana",
+        "zip": "42936"
+    },
+    "contact": {
+        "phone": "5623803842",
+        "servicePhone": "800753471"
+    },
+    "birthday": "1961-13-03",
+    "ip": "169.107.12.17",
+    "foo": "bar",
+    "profile": {
+        "about": "Film hospital cut force. World start stay will. Pressure challenge election fear natural sit nothing.\nJob although certainly foot five. Seven first suffer exist couple end.",
+        "bio": "Wonder ago peace spend miss office. Pattern ago tree assume spring.\nRole notice service step police pick control. Treat clearly black focus born. Test food young perhaps meeting total tree."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
